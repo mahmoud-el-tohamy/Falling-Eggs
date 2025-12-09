@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>day 7 task 3</title>
+    <style>
+      body {
+        overflow: hidden;
+        background-image: url("images/Easter\ Background.jpg");
+        background-size: cover;
+        margin: 0;
+        height: 100vh;
+        position: relative;
+
+      }
+      #basket {
+        width: 200px;
+        position: fixed;
+        bottom: 0;
+        left: 45vw;
+        transition: 0.1s;
+      }
+      #eggRoot {
+        width: 100vw;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+      }
+      .egg {
+        position: absolute;
+        width: 150px;
+        transition: 1s;
+      }
+      @keyframes fall {
+        from {
+          transform: translateY(-20vh);
+        }
+        to {
+          transform: translateY(70vh);
+        }
+      }
+      #cont {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        font-size: 40px;
+        text-align: center;
+        line-height: 50px;
+        z-index: 10;
+        color: green;
+        font-family:Impact;
+      }
+      #startBtn {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 20px 40px;
+        font-size: 24px;
+        cursor: pointer;
+        z-index: 10;
+        background-color: white;
+        color: green;
+        border-radius: 5px;
+        border: 3px solid green;
+        transition: 0.35s;
+      }
+      #startBtn:hover {
+        background-color: green;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="startBtn">Start Game</button>
+    <div id="cont">Catch The Eggs
+      <div>Your Score: <span id="score">0</span></div>
+    </div>
+
+    <div id="eggRoot"></div>
+    <img id="basket" src="images/basket.png" alt="basket" />
+    <script src="main.js"></script>
+  </body>
+</html>
